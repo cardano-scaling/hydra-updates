@@ -93,6 +93,19 @@
         Expanded Prometheus metrics, Grafana dashboards and example alerts
         merged, completing M3.1: metrics exposed and queryable.
       week: "2026-W44"
+    - date: "2026-11-02"
+      description: >-
+        Startup and persistence improved: unnecessary event replay is
+        skipped, required history is streamed in bounded batches, and a
+        SQLite write-queue deadlock is fixed.
+      week: "2026-W45"
+    - date: "2026-11-25"
+      description: >-
+        Major HeadLogic refactor merged: protocol decisions, state ownership
+        and execution are separated, with explicit typed workflows for
+        snapshots, deposits and decommits, making the rules easier to inspect
+        and maintain.
+      week: "2026-W48"
   summary: >-
     A more resilient, observable and operator-friendly Hydra node, reducing
     friction for SPOs and dApp teams running production infrastructure.
@@ -138,11 +151,27 @@
     - date: "2026-06-30"
       description: Hydra Working Group re-established.
       week: "2026-W27"
+    - date: "2026-09-25"
+      description: >-
+        Delegated Head demo added: independent users deposit, transact and
+        withdraw while the Head operators contribute no funds themselves,
+        including a deposit submitted directly to layer 1 using JavaScript.
+      week: "2026-W39"
     - date: "2026-10-02"
       description: >-
         Hydra Technical Workshop delivered as Cardano Foundation Developer
         Office Hours #80, completing the workstream.
       week: "2026-W40"
+    - date: "2026-10-19"
+      description: >-
+        Experimental Windows support added, with packaged hydra-node
+        binaries and automated offline smoke tests.
+      week: "2026-W43"
+    - date: "2026-11-02"
+      description: >-
+        Head capacity increased roughly eightfold, from 4,095 to 32,767
+        outputs, responding directly to a builder's request for larger Heads.
+      week: "2026-W45"
   summary: >-
     A growing and well-supported community of Hydra builders, sustained
     through direct user engagement, developer events, Dev Rel work, and an
